@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidad Privada del Sur | Portal Oficial</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="tailwind-config.js"></script>
+
+</head>
+<body class="bg-ups-gray font-sans text-gray-800 antialiased">
+
+    <header class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 h-20 flex justify-between items-center">
+            
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="h-10 w-10 bg-ups-navy text-white flex items-center justify-center rounded font-bold text-xl">
+                    UP
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold text-ups-navy leading-tight group-hover:text-ups-blue transition-colors duration-300">
+                        Universidad Privada
+                    </span>
+                    <span class="text-sm text-ups-blue font-medium tracking-wider">DEL SUR</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-ups-navy font-semibold hover:text-ups-blue transition-colors duration-300">Inicio</a>
+                <a href="#noticias" class="text-ups-navy font-semibold hover:text-ups-blue transition-colors duration-300">Noticias</a>
+                <a href="#eventos" class="text-ups-navy font-semibold hover:text-ups-blue transition-colors duration-300">Eventos</a>
+                <a href="#" class="text-ups-navy font-semibold hover:text-ups-blue transition-colors duration-300">Contacto</a>
+            </nav>
+
+            <button class="md:hidden text-ups-navy p-2 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <section class="relative bg-ups-navy text-white h-[550px] flex items-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-ups-navy via-[#003da5] to-ups-navy opacity-90 z-0"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center md:text-left">
+            <div class="hero-animate max-w-2xl">
+                <span class="inline-block py-1 px-3 rounded-full bg-ups-blue/20 text-ups-blue text-sm font-bold mb-4 border border-ups-blue/50">
+                    Admisión 2025 Abierta
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    Construye tu futuro con <br>
+                    <span class="text-ups-blue">Excelencia Académica</span>
+                </h1>
+                <p class="text-gray-200 text-lg md:text-xl mb-8 leading-relaxed">
+                    Formamos profesionales líderes, innovadores y comprometidos con el desarrollo de la sociedad.
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#" class="px-8 py-3 bg-ups-blue text-white rounded-lg font-bold hover:bg-white hover:text-ups-navy transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        Postula Ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="noticias" class="py-20 container mx-auto px-6">
+        <div class="flex justify-between items-end mb-10">
+            <div>
+                <h2 class="text-3xl font-bold text-ups-navy">Actualidad Institucional</h2>
+                <div class="h-1 w-20 bg-ups-blue mt-2 rounded"></div>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <article class="bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group h-full flex flex-col">
+                <div class="relative overflow-hidden h-48 bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Estudiantes" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <span class="text-xs font-bold text-ups-blue uppercase mb-2">Vida Universitaria</span>
+                    <h3 class="text-xl font-bold text-ups-navy mb-3 group-hover:text-ups-blue transition-colors">Inauguración del nuevo campus</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-1">Un espacio diseñado para la innovación y el aprendizaje colaborativo.</p>
+                    <a href="#" class="text-ups-navy font-bold text-sm border-b-2 border-transparent group-hover:border-ups-blue inline-block w-max transition-all">Leer nota completa</a>
+                </div>
+            </article>
+
+            <article class="bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group h-full flex flex-col">
+                <div class="relative overflow-hidden h-48 bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Graduación" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <span class="text-xs font-bold text-ups-blue uppercase mb-2">Académico</span>
+                    <h3 class="text-xl font-bold text-ups-navy mb-3 group-hover:text-ups-blue transition-colors">Graduación 2024</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-1">Celebramos el éxito de más de 500 nuevos profesionales.</p>
+                    <a href="#" class="text-ups-navy font-bold text-sm border-b-2 border-transparent group-hover:border-ups-blue inline-block w-max transition-all">Leer nota completa</a>
+                </div>
+            </article>
+
+            <article class="bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group h-full flex flex-col">
+                <div class="relative overflow-hidden h-48 bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Conferencia" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <span class="text-xs font-bold text-ups-blue uppercase mb-2">Internacional</span>
+                    <h3 class="text-xl font-bold text-ups-navy mb-3 group-hover:text-ups-blue transition-colors">Convenios Europeos</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-1">Nuevas oportunidades de intercambio estudiantil.</p>
+                    <a href="#" class="text-ups-navy font-bold text-sm border-b-2 border-transparent group-hover:border-ups-blue inline-block w-max transition-all">Leer nota completa</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="eventos" class="py-20 bg-white border-t border-gray-200">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-ups-navy text-center mb-12">Calendario de Eventos</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group bg-gray-50 border border-gray-100 rounded-xl p-6 hover:border-ups-blue hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="bg-ups-blue text-white text-xs font-bold px-2 py-1 rounded">15 NOV</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-ups-navy mb-2 leading-snug group-hover:text-ups-blue transition-colors">Congreso de Derecho</h3>
+                        <p class="text-gray-500 text-sm mb-4">Auditorio Principal</p>
+                    </div>
+                    <button class="w-full py-2 px-4 rounded-lg border border-ups-navy text-ups-navy font-semibold text-sm hover:bg-ups-navy hover:text-white transition-all duration-300">
+                        Inscribirse
+                    </button>
+                </div>
+
+                <div class="group bg-gray-50 border border-gray-100 rounded-xl p-6 hover:border-ups-blue hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="bg-ups-blue text-white text-xs font-bold px-2 py-1 rounded">20 NOV</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-ups-navy mb-2 leading-snug group-hover:text-ups-blue transition-colors">Feria Laboral</h3>
+                        <p class="text-gray-500 text-sm mb-4">Explanada Central</p>
+                    </div>
+                    <button class="w-full py-2 px-4 rounded-lg border border-ups-navy text-ups-navy font-semibold text-sm hover:bg-ups-navy hover:text-white transition-all duration-300">
+                        Inscribirse
+                    </button>
+                </div>
+
+                <div class="group bg-gray-50 border border-gray-100 rounded-xl p-6 hover:border-ups-blue hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="bg-ups-blue text-white text-xs font-bold px-2 py-1 rounded">05 DIC</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-ups-navy mb-2 leading-snug group-hover:text-ups-blue transition-colors">Workshop IA</h3>
+                        <p class="text-gray-500 text-sm mb-4">Laboratorio Cómputo</p>
+                    </div>
+                    <button class="w-full py-2 px-4 rounded-lg border border-ups-navy text-ups-navy font-semibold text-sm hover:bg-ups-navy hover:text-white transition-all duration-300">
+                        Inscribirse
+                    </button>
+                </div>
+
+                <div class="group bg-gray-50 border border-gray-100 rounded-xl p-6 hover:border-ups-blue hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="bg-ups-blue text-white text-xs font-bold px-2 py-1 rounded">12 DIC</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-ups-navy mb-2 leading-snug group-hover:text-ups-blue transition-colors">Sustentación Tesis</h3>
+                        <p class="text-gray-500 text-sm mb-4">Sala Conferencias</p>
+                    </div>
+                    <button class="w-full py-2 px-4 rounded-lg border border-ups-navy text-ups-navy font-semibold text-sm hover:bg-ups-navy hover:text-white transition-all duration-300">
+                        Inscribirse
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-ups-navy text-white pt-12 pb-6 border-t-[6px] border-ups-blue">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <div class="text-center md:text-left mb-6 md:mb-0">
+                    <h4 class="text-2xl font-bold mb-2">Universidad Privada del Sur</h4>
+                    <p class="text-gray-400 text-sm max-w-sm">
+                        Educación superior de calidad comprometida con la excelencia.
+                    </p>
+                </div>
+
+                <div>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white/10 px-6 py-3 rounded-full hover:bg-ups-blue transition-all duration-300">
+                        <svg class="w-6 h-6 fill-current text-white" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        <span class="font-semibold">www.facebook.com</span>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-6 text-center">
+                <p class="text-gray-500 text-sm">&copy; 2025 Universidad Privada del Sur. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
