@@ -1,18 +1,79 @@
-/* styles.css */
+/* styles.css - Universidad Privada del Sur */
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 
+   ANIMACIÓN DEL BANNER PRINCIPAL: FADE-IN + DESPLAZAMIENTO VERTICAL
+   
+   Esta animación combina dos efectos al cargar la página:
+   1. FADE-IN (opacidad 0 → 1): El contenido aparece gradualmente
+   2. DESPLAZAMIENTO VERTICAL (translateY 50px → 0): El contenido sube suavemente
+   
+   BENEFICIOS PARA LA NAVEGACIÓN:
+   - Captura la atención del usuario inmediatamente al entrar al sitio
+   - Crea una primera impresión profesional y moderna
+   - Guía la vista del usuario hacia el mensaje institucional principal
+   - Reduce la sensación de carga abrupta, mejorando la experiencia
+   - Genera engagement emocional con el contenido desde el inicio
+*/
 @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(30px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .hero-animate {
-    animation: fadeInUp 1.2s ease-out forwards;
+    animation: fadeInUp 1.5s ease-out forwards;
 }
 
+/* 
+   TRANSICIONES SUAVES EN BOTONES DEL MENÚ
+   
+   Las transiciones de 0.3s en enlaces y botones proporcionan:
+   
+   BENEFICIOS PARA LA NAVEGACIÓN:
+   - FEEDBACK VISUAL INMEDIATO: El usuario sabe que el elemento es clickeable
+   - MEJORA LA USABILIDAD: Los cambios graduales son más fáciles de procesar visualmente
+   - REDUCE ERRORES: El usuario puede confirmar su selección antes de hacer clic
+   - SENSACIÓN PREMIUM: Las transiciones suaves transmiten calidad y profesionalismo
+   - ACCESIBILIDAD: Usuarios con dificultades motoras tienen más tiempo para reaccionar
+   - JERARQUÍA VISUAL: Los elementos interactivos se distinguen claramente del contenido estático
+*/
+a,
+button {
+    transition: all 0.3s ease;
+}
+
+/* Enhanced hover effects */
+.group:hover {
+    transform: translateY(-2px);
+}
+
+/* Accessibility - Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
-    .hero-animate { animation: none; opacity: 1; transform: none; }
-    *, *::before, *::after {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .hero-animate {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+
+    *,
+    *::before,
+    *::after {
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
     }
 }
